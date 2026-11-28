@@ -2955,7 +2955,7 @@ INSERT INTO `settings` (`id`, `setting_key`, `setting_value`, `updated_at`) VALU
 (110, 'mail_smtp_protocol', 'ssl', '2026-10-12 05:47:13'),
 (111, 'mail_from_name', 'Cloud Aspire', '2026-08-25 19:04:15'),
 (112, 'mail_force_ipv4', '1', '2026-10-12 05:46:59'),
-(113, 'mail_smtp_password', 'gW4bljJAXRnZJJHVn2I9Uj4saPnd2c8nw9ZZnSBvUPSNtNKNDGKdyJOw6gOh6w68', '2026-10-12 06:00:13'),
+(113, 'mail_smtp_password', '', '2026-10-12 06:00:13'),
 (1039, 'social_facebook_url', '', '2026-07-05 08:31:17'),
 (1040, 'social_facebook_enabled', '0', '2026-07-05 08:31:17'),
 (1041, 'social_instagram_url', 'https://www.instagram.com/cloudaspire.in/', '2026-07-05 08:31:17'),

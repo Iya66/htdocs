@@ -127,7 +127,7 @@ INSERT INTO `settings` (`setting_key`, `setting_value`) VALUES
 ('mail_smtp_protocol', 'tls'),
 ('mail_from_name', 'Cloud Aspire'),
 ('mail_force_ipv4', '0'),
-('mail_smtp_password', 'cloudaspire@2026'),
+('mail_smtp_password', ''),
 ('social_facebook', 'https://facebook.com'),
 ('social_instagram', 'https://www.instagram.com/cloudaspire.in/'),
 ('social_twitter', 'https://twitter.com'),
