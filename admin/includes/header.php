@@ -271,7 +271,7 @@ $safe_accent  = preg_match('/^#[0-9a-fA-F]{3,8}$/', (string)$theme_accent)  ? $t
  <div class="sidebar-header">
  <a href="<?= $base_path ?>dashboard" class="sidebar-logo">
  <?php if ($site_logo): ?>
- <img src="<?= $base_path . '../' . htmlspecialchars($site_logo, ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($site_name, ENT_QUOTES, 'UTF-8') ?>">
+ <img src="<?= $base_path . '../' . htmlspecialchars($site_logo, ENT_QUOTES, 'UTF-8') ?>?v=<?= time() ?>" alt="<?= htmlspecialchars($site_name, ENT_QUOTES, 'UTF-8') ?>">
  <?php else: ?>
  <i class="fas fa-layer-group" style="color: var(--primary)"></i>
  <?php endif; ?>

@@ -674,10 +674,9 @@ if (isset($conn)) {
             <div style="margin-bottom: 18px;">
                 <a href="<?= $base_url ?>/" class="cdm-logo" style="color: #ffffff;">
                     <?php if ($site_logo): ?>
-                    <img src="<?= $base_url ?>/<?= htmlspecialchars(ltrim($site_logo, '/')) ?>" alt="<?= htmlspecialchars($site_name) ?>" style="max-height: 48px;">
-                    <?php else: ?>
-                    <span><?= htmlspecialchars(explode(' ', $site_name)[0]) ?></span><span style="color: #fb9a27;"><?= htmlspecialchars(substr($site_name, strlen(explode(' ', $site_name)[0]))) ?></span>
+                    <img src="<?= $base_url ?>/<?= htmlspecialchars(ltrim($site_logo, '/')) ?>?v=<?= time() ?>" alt="<?= htmlspecialchars($site_name) ?>" style="max-height: 48px; width: 44px; height: 44px; border-radius: 50%; object-fit: contain; box-shadow: 0 2px 8px rgba(0,0,0,0.25);">
                     <?php endif; ?>
+                    <span><?= htmlspecialchars(explode(' ', $site_name)[0]) ?></span><span style="color: #fb9a27;"><?= htmlspecialchars(substr($site_name, strlen(explode(' ', $site_name)[0]))) ?></span>
                 </a>
             </div>
             <p class="cdm-footer-bio">

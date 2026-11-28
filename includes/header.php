@@ -301,17 +301,19 @@ $display_desc = $page_settings['meta_description'] ?? (isset($pageDesc) ? $pageD
         }
 
         .cdm-logo img {
-            width: 180px;
-            max-width: 195px;
-            height: auto;
-            max-height: 56px;
+            width: 46px;
+            height: 46px;
+            max-width: 46px;
+            max-height: 46px;
             object-fit: contain;
+            border-radius: 50%;
             display: block;
+            box-shadow: 0 2px 8px rgba(3, 34, 143, 0.12);
             transition: transform 0.25s ease;
         }
 
         .cdm-logo img:hover {
-            transform: scale(1.02);
+            transform: scale(1.05);
         }
 
         .cdm-logo span {
@@ -524,12 +526,14 @@ $display_desc = $page_settings['meta_description'] ?? (isset($pageDesc) ? $pageD
         }
 
         .cdm-drawer-logo {
-            width: auto;
-            max-width: 125px;
-            max-height: 38px;
-            height: auto;
+            width: 42px;
+            height: 42px;
+            max-width: 42px;
+            max-height: 42px;
+            border-radius: 50%;
             object-fit: contain;
             display: block;
+            box-shadow: 0 2px 6px rgba(3, 34, 143, 0.15);
         }
 
         .cdm-drawer-logo-text {
@@ -810,8 +814,12 @@ $display_desc = $page_settings['meta_description'] ?? (isset($pageDesc) ? $pageD
                 padding: 0 16px;
             }
             .cdm-logo img {
-                width: 165px;
-                max-height: 52px;
+                width: 44px;
+                height: 44px;
+                max-width: 44px;
+                max-height: 44px;
+                border-radius: 50%;
+                object-fit: contain;
             }
             .cdm-nav {
                 gap: 16px;
@@ -839,9 +847,12 @@ $display_desc = $page_settings['meta_description'] ?? (isset($pageDesc) ? $pageD
                 padding: 0 20px;
             }
             .cdm-logo img {
-                width: 140px;
-                max-width: 150px;
-                max-height: 48px;
+                width: 42px;
+                height: 42px;
+                max-width: 42px;
+                max-height: 42px;
+                border-radius: 50%;
+                object-fit: contain;
             }
             .cdm-btn-quote {
                 padding: 8px 16px;
@@ -867,10 +878,11 @@ $display_desc = $page_settings['meta_description'] ?? (isset($pageDesc) ? $pageD
                 flex-shrink: 0;
             }
             .cdm-logo img {
-                width: 118px;
-                max-width: 128px;
-                height: auto;
-                max-height: 42px;
+                width: 38px;
+                height: 38px;
+                max-width: 38px;
+                max-height: 38px;
+                border-radius: 50%;
                 object-fit: contain;
                 display: block;
             }
@@ -898,10 +910,9 @@ $display_desc = $page_settings['meta_description'] ?? (isset($pageDesc) ? $pageD
         <div class="container">
             <a href="<?= $base_url ?>/" class="cdm-logo">
                 <?php if ($site_logo): ?>
-                <img src="<?= $base_url ?>/<?= htmlspecialchars(ltrim($site_logo, '/')) ?>" alt="<?= htmlspecialchars($site_name) ?>">
-                <?php else: ?>
-                <span><?= htmlspecialchars(explode(' ', $site_name)[0]) ?></span><span class="accent"><?= htmlspecialchars(substr($site_name, strlen(explode(' ', $site_name)[0]))) ?></span>
+                <img src="<?= $base_url ?>/<?= htmlspecialchars(ltrim($site_logo, '/')) ?>?v=<?= time() ?>" alt="<?= htmlspecialchars($site_name) ?>">
                 <?php endif; ?>
+                <span><?= htmlspecialchars(explode(' ', $site_name)[0]) ?></span><span class="accent"><?= htmlspecialchars(substr($site_name, strlen(explode(' ', $site_name)[0]))) ?></span>
             </a>
 
             <?php $cp = basename($_SERVER["PHP_SELF"]); ?>
@@ -962,7 +973,7 @@ $display_desc = $page_settings['meta_description'] ?? (isset($pageDesc) ? $pageD
         <div class="cdm-drawer-header">
             <a href="<?= $base_url ?>/" class="cdm-drawer-brand" aria-label="<?= htmlspecialchars($site_name) ?> Home">
                 <?php if ($site_logo): ?>
-                <img src="<?= $base_url ?>/<?= htmlspecialchars(ltrim($site_logo, '/')) ?>" alt="<?= htmlspecialchars($site_name) ?>" class="cdm-drawer-logo">
+                <img src="<?= $base_url ?>/<?= htmlspecialchars(ltrim($site_logo, '/')) ?>?v=<?= time() ?>" alt="<?= htmlspecialchars($site_name) ?>" class="cdm-drawer-logo">
                 <?php else: ?>
                 <span class="cdm-drawer-logo-text"><?= htmlspecialchars($site_name) ?></span>
                 <?php endif; ?>

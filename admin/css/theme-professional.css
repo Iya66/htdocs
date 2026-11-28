@@ -286,9 +286,10 @@ a:hover {
 }
 
 .sidebar-logo img {
- width: 32px;
- height: 32px;
- border-radius: var(--radius-md);
+ width: 34px;
+ height: 34px;
+ border-radius: 50%;
+ object-fit: contain;
 }
 
 /* Sidebar Navigation */
