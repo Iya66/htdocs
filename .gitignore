@@ -1,18 +1,48 @@
-# Backups
-backups/
-admin/uploads/backups/*.zip
-admin/uploads/backups/*.sql
+# ==============================================================================
+# Environment & Sensitive Files
+# ==============================================================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+app/.env
+app/.env.*
+!app/.env.example
+!app/.env.*.example
+*.pem
+*.key
+*.cert
+*.crt
 
-# Composer & Node
+# ==============================================================================
+# Backup Archives & Temporary Database Dumps
+# ==============================================================================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.bak
+backups/*
+!backups/.htaccess
+!backups/.gitkeep
+admin/uploads/backups/*
+!admin/uploads/backups/.htaccess
+!admin/uploads/backups/index.html
+!admin/uploads/backups/index.php
+
+# ==============================================================================
+# Composer & Node Dependencies
+# ==============================================================================
 vendor/
 node_modules/
 composer.phar
 
-# Logs and temp
+# ==============================================================================
+# Logs and Cache
+# ==============================================================================
 logs/
 tmp/
 *.log
-
-# Environment files
-app/.env
-.env
+error_log
